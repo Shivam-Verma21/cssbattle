@@ -22,5 +22,5 @@ Challenge: <https://cssbattle.dev/play/Mfl2Jt5uhqkoqAjhU99x>
 ## Code
 
 ```html
-<div><p a><p a b></div><p c><style>*{background:#DCE8E4}[a],[c]{background:#2B3A67}div,[c]{border-radius:50%}div{width:220;height:220;background:#E94F37;margin:40 82;overflow:hidden}[a]{width:110;height:110;margin:0-55;box-shadow:116q 116q#2B3A67;transform:skewX(45deg)}[b]{rotate:90deg;margin:-165 110}[c]{width:40;height:40;border:32q solid#DCE8E4;margin:-200 142;position:fixed
+<p a><p b><style>*{background:#DCE8E4;border-radius:50%}[b]{width:40;height:40;background:#2B3A67;border:32q solid#DCE8E4;margin:-200 142}[a]{width:220;height:220;margin:40 82;background:repeating-conic-gradient(#2B3A67 0 45deg,#E94F37 0 90deg
 ```
