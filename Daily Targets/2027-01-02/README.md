@@ -22,5 +22,5 @@ Challenge: <https://cssbattle.dev/play/FUOEnRE8UCmLcD6GLlAn>
 ## Code
 
 ```html
-<p a><p a b><p c><p c d><style>*{background:#171A1D;border-radius:5pc 5pc 0 0}[a]{width:72;height:95;background:#0000;border:solid#16C4AC;border-width:40 40 0;margin:44 88}[b]{border-color:FFE14D;scale:-1;margin:-102 144}[c]{width:40;height:21;background:#FFE14D;margin:-156 144;box-shadow:7pc 0#FFE14D}[d]{background:#16C4AC;scale:-1;margin:214 88;box-shadow:-7pc 0#16C4AC
+<p a><p a b><p c><style>*{background:#171A1D}[a]{width:72;height:95;background:#0000;border:solid#16C4AC;border-width:40 40 0;border-radius:5pc 5pc 0 0;margin:44 88}[b]{border-color:FFE14D;scale:-1;margin:-102 144}[c]{width:40;height:40;border-radius:50%;background:#FFE14D;color:16C4AC;margin:-156 144;box-shadow:7pc 0#FFE14D,-7ch 63q,7ch 63q
 ```
